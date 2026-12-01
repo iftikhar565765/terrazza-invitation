@@ -195,15 +195,13 @@
     <span class="opening__glow" aria-hidden="true" data-element-key="opening-glow"></span>
 
     <div class="opening__inner">
-      <p class="opening__eyebrow eyebrow" data-content="content.openingEyebrow" data-element-key="opening-eyebrow">The wedding of</p>
       <p class="opening__names script" data-content="couple.names" data-element-key="opening-names">Arabella &amp; Theodore</p>
 
       <div class="sealcard-stage">
         <span class="sealcard-shadow" aria-hidden="true" data-element-key="card-shadow"></span>
 
         <!-- The whole sealed letter is one accessible control -->
-        <button id="invite-card" class="sealcard" type="button" aria-label="Open your invitation"
-          aria-describedby="opening-hint">
+        <button id="invite-card" class="sealcard" type="button" aria-label="Open your invitation">
           <span class="sealcard__book" aria-hidden="true">
             <span class="sealcard__inside">
               <span class="sealcard__mono script" data-content="couple.initials">A · T</span>
@@ -234,14 +232,7 @@
         </button>
       </div>
 
-      <p class="opening__hint" id="opening-hint" data-element-key="opening-hint">
-        <svg class="opening__hint-orn" viewBox="0 0 120 34" aria-hidden="true">
-          <use href="#orn-sprig" />
-        </svg>
-        <span data-content="content.openingHint">Press the seal to open</span>
-      </p>
 
-      <button id="open-invitation" class="btn btn--solid opening__open" type="button" data-content="content.openButton" data-element-key="open-button">Open the Invitation</button>
       <button id="skip-intro" class="opening__skip" type="button" data-content="content.skipButton">Skip straight to the invitation</button>
     </div>
   </section>
