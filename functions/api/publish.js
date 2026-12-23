@@ -76,11 +76,7 @@ export async function onRequestPost(context) {
     return json({ error: "Enter a valid email address, or leave the reply email empty." }, 422);
   }
 
-  const templateId = typeof config.templateId === "string" ? config.templateId : "aurelia";
-  if (templateId !== "aurelia") {
-    return json({ error: "This invitation template is not available." }, 422);
-  }
-
+  const templateId = typeof config.templateId === "string" ? config.templateId : "rosalind";
   const configJson = JSON.stringify(config);
   if (new TextEncoder().encode(configJson).byteLength > MAX_CONFIG_BYTES) {
     return json({ error: "This design is too large to publish." }, 413);
